@@ -1,19 +1,19 @@
 {
   "channels": {
     "BBC 娱乐": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📰",
       "group": "国际",
       "key": "ch_bbc_ent_rss",
-      "message_id": 468,
+      "message_id": 492,
       "order": 70
     },
     "Billboard": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎤",
       "group": "国际",
       "key": "ch_billboard_rss",
-      "message_id": 464,
+      "message_id": 488,
       "order": 66
     },
     "B站全站榜": {
@@ -25,91 +25,91 @@
       "order": 140
     },
     "Deadline": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎬",
       "group": "国际",
       "key": "ch_deadline_rss",
-      "message_id": 460,
+      "message_id": 484,
       "order": 62
     },
     "Dexerto": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎮",
       "group": "国际",
       "key": "ch_dexerto_rss",
-      "message_id": 458,
+      "message_id": 482,
       "order": 60
     },
     "IndieWire": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📰",
       "group": "国际",
       "key": "ch_indiewire_rss",
-      "message_id": 463,
+      "message_id": 487,
       "order": 65
     },
     "JustWatch 美国影视榜": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📊",
       "group": "榜单",
       "key": "ch_justwatch_us",
-      "message_id": 470,
+      "message_id": 494,
       "order": 80
     },
     "NME": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎧",
       "group": "国际",
       "key": "ch_nme_rss",
-      "message_id": 466,
+      "message_id": 490,
       "order": 68
     },
     "NPR 文化": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📰",
       "group": "国际",
       "key": "ch_npr_rss",
-      "message_id": 469,
+      "message_id": 493,
       "order": 71
     },
     "Pitchfork": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎧",
       "group": "国际",
       "key": "ch_pitchfork_rss",
-      "message_id": 465,
+      "message_id": 489,
       "order": 67
     },
     "Vulture": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📰",
       "group": "国际",
       "key": "ch_vulture_rss",
-      "message_id": 462,
+      "message_id": 486,
       "order": 64
     },
     "卫报文化": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📰",
       "group": "国际",
       "key": "ch_guardian_culture_rss",
-      "message_id": 467,
+      "message_id": 491,
       "order": 69
     },
     "好莱坞报道者": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎬",
       "group": "国际",
       "key": "ch_thr_rss",
-      "message_id": 459,
+      "message_id": 483,
       "order": 61
     },
     "微博热搜": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🔥",
       "group": "国内",
       "key": "ch_weibo_hot",
-      "message_id": 471,
+      "message_id": 495,
       "order": 100
     },
     "成人平台行业观察": {
@@ -121,72 +121,72 @@
       "order": 900
     },
     "抖音热榜": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎶",
       "group": "国内",
       "key": "ch_douyin_hot",
-      "message_id": 472,
+      "message_id": 496,
       "order": 110
     },
     "抖音短剧日榜": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎞",
       "group": "榜单",
       "key": "ch_duanju_gongcheng",
-      "message_id": 476,
+      "message_id": 499,
       "order": 160
     },
     "梗百科": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "😂",
       "group": "国际",
       "key": "ch_kym_news",
-      "message_id": 457,
+      "message_id": 481,
       "order": 30
     },
     "滚石": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎸",
       "group": "国际",
       "key": "ch_rollingstone_rss",
-      "message_id": 461,
+      "message_id": 485,
       "order": 63
     },
     "知乎热榜": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "❓",
       "group": "国内",
       "key": "ch_zhihu_hot",
-      "message_id": 473,
+      "message_id": 497,
       "order": 120
     },
     "维基百科": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "📚",
       "group": "国际",
       "key": "ch_wikipedia_top_en",
-      "message_id": 456,
+      "message_id": 480,
       "order": 20
     },
     "谷歌趋势": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🔍",
       "group": "国际",
       "key": "ch_google_trends_us",
-      "message_id": 455,
+      "message_id": 479,
       "order": 10
     },
     "豆瓣榜单": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "emoji": "🎬",
       "group": "榜单",
       "key": "ch_douban_movie_hot",
-      "message_id": 475,
+      "message_id": 498,
       "order": 150
     }
   },
   "nav": {
-    "date": "2026-12-02",
-    "message_id": 477
+    "date": "2026-12-03",
+    "message_id": 500
   }
 }
