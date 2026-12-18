@@ -1,0 +1,613 @@
+[
+  {
+    "also_in": [
+      "微博热搜"
+    ],
+    "channel": "抖音热榜",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "抖音热榜第13·热度914.3万",
+    "id": "286e4985b807",
+    "kind": "trend",
+    "published": "",
+    "rank": 13,
+    "region": "cn",
+    "score": 0.767,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "漫威电影《复仇者联盟5：毁灭之日》（Avengers: Doomsday）正式上映。作为漫威电影宇宙的重要续作，该片备受全球影迷关注。目前，影片已在全球多个地区开启公映，观众对剧情走向及角色表现展开了热烈讨论。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "复仇者联盟5正式上映",
+    "title_zh": "《复仇者联盟5》正式上映",
+    "url": "https://www.douyin.com/hot/2809930"
+  },
+  {
+    "also_in": [
+      "抖音热榜"
+    ],
+    "channel": "微博热搜",
+    "drama_signal": "灾难无情 vs 守望相助",
+    "flags": [],
+    "heat_text": "微博热搜第2·热度125.9万",
+    "id": "735761e7b259",
+    "kind": "trend",
+    "published": "",
+    "rank": 2,
+    "region": "cn",
+    "score": 0.7657,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "甘肃会宁发生地震灾害。根据最新统计数据，此次地震已造成39人遇难，相关救援与善后工作正在紧急展开。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "甘肃会宁地震已致39人遇难",
+    "title_zh": "甘肃会宁地震已致39人遇难",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B439%E4%BA%BA%E9%81%87%E9%9A%BE%23"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Vulture"
+    ],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [
+      "follow_up"
+    ],
+    "heat_text": "维基浏览59.5万（12/15），较前日×3.1",
+    "id": "732bebc2127c",
+    "kind": "rank",
+    "published": "2026-12-15T00:00:00+00:00",
+    "rank": 3,
+    "region": "intl",
+    "score": 0.7241,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "漫威影业打造的2026年超级英雄电影《复仇者联盟：末日》（Avengers: Doomsday）在维基百科浏览量大涨，该片根据漫威漫画改编。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Avengers: Doomsday",
+    "title_zh": "漫威超级英雄电影《复仇者联盟：末日》引关注",
+    "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+  },
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "观众对年俗文化的期待 vs 对春晚阵容的好奇与猜测",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度222.9万",
+    "id": "3d4e5b745483",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "中央广播电视总台羊年春晚正式官宣，相关话题迅速登上微博热搜榜首。作为承载着亿万中国家庭除夕记忆的国民级文化盛宴，春晚的每一次消息发布都牵动着广大网友的心，引发了关于节目阵容、主持人和创意环节的种种猜测与讨论。",
+    "tags": [
+      "影视综艺",
+      "社会热点"
+    ],
+    "title": "羊年春晚官宣",
+    "title_zh": "羊年春晚官宣定档，引发全网关注与期待",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3%23"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1153.9万",
+    "id": "c2b78de2ae0a",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "相关平台正式发布了羊年春节联欢晚会的主题与主标识。这一传统文化活动的启动吸引了广大网友的目光。相关的筹备工作正在推进中。",
+    "tags": [
+      "社会热点",
+      "怀旧"
+    ],
+    "title": "羊年春晚主题主标识发布",
+    "title_zh": "羊年春晚主题主标识发布",
+    "url": "https://www.douyin.com/hot/2812518"
+  },
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "严格考勤制度 vs 职场生存压力",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度115万",
+    "id": "6b902b7599b9",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "一名程序员因在一年内累计迟到2852分钟（约47.5小时）而被公司辞退，引发网友热议。该事件触及了职场考勤制度与员工个人时间管理之间的矛盾，目前关于辞退是否合规的讨论在社交媒体上持续发酵。",
+    "tags": [
+      "职场生活"
+    ],
+    "title": "程序员1年迟到2852分钟被辞退",
+    "title_zh": "程序员因一年迟到近48小时被辞退",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%A8%8B%E5%BA%8F%E5%91%981%E5%B9%B4%E8%BF%9F%E5%88%B02852%E5%88%86%E9%92%9F%E8%A2%AB%E8%BE%9E%E9%80%80%23"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1199.6万",
+    "id": "071bfa9b3afe",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "甘肃会宁的救援工作正在持续进行中。起因未说明。目前各方力量正全力展开救援。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "甘肃会宁救援持续进行中",
+    "title_zh": "甘肃会宁救援持续进行中",
+    "url": "https://www.douyin.com/hot/2805243"
+  },
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "消费者心疼基层员工 vs 品牌繁琐新品设计",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度111.7万",
+    "id": "24cb8b31d79c",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "近日，大量网友在社交平台上喊话知名茶饮品牌茶百道下架其推出的苹果糖产品。起因是该产品制作过程繁琐，有门店员工透露制作苹果糖花费了近5个小时。此事引发了消费者对产品设计合理性及一线员工工作负担的讨论，网友纷纷呼吁品牌取消该单品。",
+    "tags": [
+      "职场生活",
+      "社会热点"
+    ],
+    "title": "网友喊话茶百道下架苹果糖",
+    "title_zh": "网友喊话茶百道下架苹果糖",
+    "url": "https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E8%8C%B6%E7%99%BE%E9%81%93%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96%23"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览73.6万（12/13）",
+    "id": "42f93c0bbb43",
+    "kind": "rank",
+    "published": "2026-12-13T00:00:00+00:00",
+    "rank": 2,
+    "region": "intl",
+    "score": 0.5458,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "美国男演员，以主演电视剧《无敌金刚》（The Six Million Dollar Man）闻名。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "Lee Majors",
+    "title_zh": "李·梅杰斯（Lee Majors）",
+    "url": "https://en.wikipedia.org/wiki/Lee_Majors"
+  },
+  {
+    "also_in": [
+      "卫报文化"
+    ],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览13万（12/14）",
+    "id": "ef540104d7f9",
+    "kind": "rank",
+    "published": "2026-12-14T00:00:00+00:00",
+    "rank": 10,
+    "region": "intl",
+    "score": 0.5312,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "由安迪·瑟金斯（Andy Serkis）执导的《指环王》系列全新奇幻电影。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "title_zh": "《指环王：追捕咕噜》（The Lord of the Rings: The H…",
+    "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Hunt_for_Gollum"
+  },
+  {
+    "also_in": [
+      "BBC 娱乐"
+    ],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览6.5万（12/14），较前日×3.0",
+    "id": "d02185d587d5",
+    "kind": "rank",
+    "published": "2026-12-14T00:00:00+00:00",
+    "rank": 24,
+    "region": "intl",
+    "score": 0.5103,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "北爱尔兰知名电视节目主持人与记者（1959–2026）。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "Eamonn Holmes",
+    "title_zh": "埃蒙·霍姆斯（Eamonn Holmes）",
+    "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览23.2万（12/12），较前日×7.9",
+    "id": "4376f4ab67f8",
+    "kind": "rank",
+    "published": "2026-12-12T00:00:00+00:00",
+    "rank": 7,
+    "region": "intl",
+    "score": 0.4361,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "马丁·巴科莱（Martin Bakole）是一位出生于1993年的刚果职业拳击手。",
+    "tags": [
+      "体育"
+    ],
+    "title": "Martin Bakole",
+    "title_zh": "刚果职业拳击手马丁·巴科莱",
+    "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览21.5万（12/12），较前日×6.8",
+    "id": "a2c9f199c7fc",
+    "kind": "rank",
+    "published": "2026-12-12T00:00:00+00:00",
+    "rank": 8,
+    "region": "intl",
+    "score": 0.4339,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "德昂塔·维尔德（Deontay Wilder）是一位出生于1985年的美国职业拳击手。",
+    "tags": [
+      "体育"
+    ],
+    "title": "Deontay Wilder",
+    "title_zh": "美国职业拳击手德昂塔·维尔德",
+    "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览20.7万（12/12），较前日×4.3",
+    "id": "377e05c52da5",
+    "kind": "rank",
+    "published": "2026-12-12T00:00:00+00:00",
+    "rank": 9,
+    "region": "intl",
+    "score": 0.4327,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "2026年Wrestlepalooza是由美国世界摔角娱乐（WWE）公司制作的职业摔角付费直播赛事。",
+    "tags": [
+      "体育",
+      "音乐演出"
+    ],
+    "title": "Wrestlepalooza (2026)",
+    "title_zh": "WWE 2026年摔角狂热大赛",
+    "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_%282026%29"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Deadline"
+    ],
+    "channel": "滚石",
+    "drama_signal": "检方卷土重来 vs 辩方誓要公开庭审洗清冤屈",
+    "flags": [],
+    "heat_text": "",
+    "id": "e3ae9d6dfa89",
+    "kind": "news",
+    "published": "2026-12-16T01:16:06+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4295,
+    "section": "daily",
+    "source": "rollingstone_rss",
+    "source_name": "滚石 Rolling Stone",
+    "summary_zh": "新墨西哥州阿尔伯克基的检方在法官因大陪审团程序瑕疵撤销先前起诉两个月后，重新对演员蒂莫西·布斯菲尔德（Timothy Busfield）提起虐童指控。伯纳利洛县副地方检察官丽贝卡·雷耶斯（Rebekah Reyes）在新的刑事文件中，对布斯菲尔德提出四项三级对未成年人刑事性接触罪，以及一项指控其“鲁莽”进行“有预谋诱导”行为的儿童虐待罪。布斯菲尔德的律师对此表示失望与意外，但同时也认为这给了他们一个在公开法庭全面澄清、证明清白的机会。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "Timothy Busfield Child Sex Abuse Charges Refiled in New Mexico",
+    "title_zh": "蒂莫西·布斯菲尔德（Timothy Busfield）在新墨西哥州再次面临虐童…",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/timothy-busfield-child-sex-abuse-charges-refiled-new-mexico-1235676838/"
+  },
+  {
+    "also_in": [
+      "Deadline",
+      "滚石"
+    ],
+    "channel": "好莱坞报道者",
+    "drama_signal": "好莱坞名导坚称清白的绝地反击 vs 司法系统持续升级的严厉指控",
+    "flags": [],
+    "heat_text": "",
+    "id": "e321f9fec31c",
+    "kind": "news",
+    "published": "2026-12-16T00:28:11+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4271,
+    "section": "daily",
+    "source": "thr_rss",
+    "source_name": "好莱坞报道者 THR",
+    "summary_zh": "新墨西哥州的检察官近日重新对演员兼导演蒂莫西·布斯菲尔德（Timothy Busfield）提起指控，指控他在福斯（Fox）剧集《清洁工》（The Cleaning Lady）片场涉嫌对一名儿童进行性虐待。布斯菲尔德面临四项三级未成年人刑事性接触罪和一项虐待儿童罪指控，若所有罪名成立，他将面临最高27年的监禁。在此之前，当地法官曾因检察官在向大陪审团呈报案件时“未能表现公正公平”而驳回了此案。布斯菲尔德自案件发生以来一直否认所有指控，其辩护律师拉里·斯坦（Larry Stein）表示，对检察官重新起诉感到失望和惊讶，但也认为这提供了在公开法庭上证明清白的机会。",
+    "tags": [
+      "明星八卦",
+      "影视综艺"
+    ],
+    "title": "Timothy Busfield Child Sex Abuse Charges Refiled",
+    "title_zh": "蒂莫西·布斯菲尔德面临的儿童性虐待指控被检察官重新提起",
+    "url": "https://www.hollywoodreporter.com/news/general-news/timothy-busfield-child-sex-abuse-charges-refiled-1236777882/"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览17.1万（12/12），较前日×3.9",
+    "id": "96e338bcc1e0",
+    "kind": "rank",
+    "published": "2026-12-12T00:00:00+00:00",
+    "rank": 10,
+    "region": "intl",
+    "score": 0.427,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "亚历山大·乌塞克（Oleksandr Usyk）是一位出生于1987年的乌克兰职业拳击手。",
+    "tags": [
+      "体育"
+    ],
+    "title": "Oleksandr Usyk",
+    "title_zh": "乌克兰职业拳击手亚历山大·乌塞克",
+    "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览16.4万（12/11）",
+    "id": "56396e0d2112",
+    "kind": "rank",
+    "published": "2026-12-11T00:00:00+00:00",
+    "rank": 9,
+    "region": "intl",
+    "score": 0.4257,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "日本市川市动物园的一只日本猕猴宝宝，也被称为 Punch-kun。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "Punch (monkey)",
+    "title_zh": "小猴子彭奇（Punch）",
+    "url": "https://en.wikipedia.org/wiki/Punch_%28monkey%29"
+  },
+  {
+    "also_in": [
+      "滚石",
+      "卫报文化"
+    ],
+    "channel": "Vulture",
+    "drama_signal": "好莱坞争议巨星卸下防备坦露心声的窥探欲",
+    "flags": [],
+    "heat_text": "",
+    "id": "707a705ef039",
+    "kind": "news",
+    "published": "2026-12-15T18:40:04-05:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4248,
+    "section": "daily",
+    "source": "vulture_rss",
+    "source_name": "Vulture",
+    "summary_zh": "63岁的演员约翰尼·德普（Johnny Depp）正与曾获艾美奖的导演艾伦·休斯（Allen Hughes）合作，为网飞（Netflix）打造一部四集个人纪录片。导演透露该片“百无禁忌”，获得了这位一向极其注重隐私的演员在生活、日记以及个人档案上的完全访问权限。这也是德普在经历与前妻安珀·赫德（Amber Heard）的高调名誉诽谤官司之后，继近期主演电影《埃比尼泽》（Ebenezer）后的又一重大动作，该片预计于2027年正式上映。",
+    "tags": [
+      "明星八卦",
+      "影视综艺"
+    ],
+    "title": "A Johnny Depp Docuseries Is Underway at Netflix",
+    "title_zh": "网飞（Netflix）正在制作约翰尼·德普（Johnny Depp）个人纪录片…",
+    "url": "http://www.vulture.com/article/a-johnny-depp-docuseries-is-underway-at-netflix.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览15.5万（12/11），较前日×8.2",
+    "id": "92d81edfd7b1",
+    "kind": "rank",
+    "published": "2026-12-11T00:00:00+00:00",
+    "rank": 11,
+    "region": "intl",
+    "score": 0.424,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "活跃于影视圈的美国女演员曼尼·L·佩雷斯（Manni L. Perez）。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Manni L. Perez",
+    "title_zh": "曼尼·L·佩雷斯（Manni L. Perez）",
+    "url": "https://en.wikipedia.org/wiki/Manni_L._Perez"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览15万（12/13）",
+    "id": "923b9efcfbec",
+    "kind": "rank",
+    "published": "2026-12-13T00:00:00+00:00",
+    "rank": 8,
+    "region": "intl",
+    "score": 0.423,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "美国硬摇滚乐队“旅行者”（Journey）、“劣迹合唱团”（Bad English）的鼓手兼歌手。",
+    "tags": [
+      "音乐演出",
+      "怀旧"
+    ],
+    "title": "Deen Castronovo",
+    "title_zh": "迪恩·卡斯特罗诺沃（Deen Castronovo）",
+    "url": "https://en.wikipedia.org/wiki/Deen_Castronovo"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览38.4万（12/16）",
+    "id": "98ec5a2fbaf8",
+    "kind": "rank",
+    "published": "2026-12-16T00:00:00+00:00",
+    "rank": 5,
+    "region": "intl",
+    "score": 0.4203,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "新加坡著名雌性苏门答腊猩猩（Sumatran orangutan）及该国旅游业标志性吉祥物。",
+    "tags": [
+      "怀旧"
+    ],
+    "title": "Ah Meng",
+    "title_zh": "阿明（Ah Meng）",
+    "url": "https://en.wikipedia.org/wiki/Ah_Meng"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览13.2万（12/13），较前日×12.7",
+    "id": "72747e155513",
+    "kind": "rank",
+    "published": "2026-12-13T00:00:00+00:00",
+    "rank": 12,
+    "region": "intl",
+    "score": 0.419,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "现效力于终极格斗冠军赛（UFC）轻量级的巴西综合格斗运动员。",
+    "tags": [
+      "体育"
+    ],
+    "title": "Diego Lopes (fighter)",
+    "title_zh": "迭戈·洛佩斯（Diego Lopes）",
+    "url": "https://en.wikipedia.org/wiki/Diego_Lopes_%28fighter%29"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览13万（12/13），较前日×7.9",
+    "id": "ef8e93a6a94d",
+    "kind": "rank",
+    "published": "2026-12-13T00:00:00+00:00",
+    "rank": 13,
+    "region": "intl",
+    "score": 0.4187,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "美国老牌男演员、喜剧演员、歌手兼舞者。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "Dick Van Dyke",
+    "title_zh": "迪克·范·戴克（Dick Van Dyke）",
+    "url": "https://en.wikipedia.org/wiki/Dick_Van_Dyke"
+  },
+  {
+    "also_in": [
+      "滚石",
+      "Vulture",
+      "Billboard"
+    ],
+    "channel": "Deadline",
+    "drama_signal": "对多年老搭档离世的不舍 vs 回忆过往合作的温馨感念",
+    "flags": [],
+    "heat_text": "",
+    "id": "cafbbacc4633",
+    "kind": "news",
+    "published": "2026-12-13T21:03:00+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4176,
+    "section": "daily",
+    "source": "deadline_rss",
+    "source_name": "Deadline",
+    "summary_zh": "随着《无敌金刚》（The Six Million Dollar Man）主演李·梅杰斯以87岁高龄离世，曾在衍生剧《无敌女金刚》（The Bionic Woman）中与其长期合作的林赛·瓦格纳（Lindsay Wagner）在社交媒体上深情发文悼念。她回忆了两人早期拍摄时经历的高强度工作，并分享了后来在巡回见面会和重聚电影中共同度过、充满欢声笑语的美好回忆。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "‘Bionic Woman’s Lindsay Wagner Pays Tribute To Lee Majors, Recounts “Fondest Memories” With ‘Six Million Dollar Man’ Co-Star",
+    "title_zh": "《无敌女金刚》主演林赛·瓦格纳（Lindsay Wagner）发文悼念搭档李·…",
+    "url": "https://deadline.com/2026/12/lee-majors-tribute-bionic-woman-lindsay-wagner-1237249192/"
+  }
+]

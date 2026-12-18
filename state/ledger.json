@@ -4259,6 +4259,7 @@
   },
   "2026-12-18": {
     "_complete_daily": true,
+    "_complete_weekly": true,
     "ch_bbc_ent_rss": {
       "message_id": 855,
       "status": "sent",
@@ -4378,6 +4379,16 @@
       "message_id": 864,
       "status": "sent",
       "ts": "2026-12-18T03:14:42.303791+00:00"
+    },
+    "weekly#1": {
+      "message_id": 866,
+      "status": "sent",
+      "ts": "2026-12-18T10:00:02.983791+00:00"
+    },
+    "weekly#2": {
+      "message_id": 867,
+      "status": "sent",
+      "ts": "2026-12-18T10:00:04.002561+00:00"
     }
   }
 }
