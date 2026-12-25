@@ -1,0 +1,628 @@
+[
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "巨额债务压力 vs 老年人保障缺失",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度114.2万",
+    "id": "5d4c643e761c",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "近日，微博热搜出现了一起七旬老人贷款购买高额保险后无力续保的事件。具体贷款原因及涉事保险公司未在摘要中说明。目前该事件引发了网友对老年人金融消费安全的广泛关注与讨论。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "七旬老人贷款买880万保险无力续保",
+    "title_zh": "七旬老人贷款买880万保险无力续保",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%B8%83%E6%97%AC%E8%80%81%E4%BA%BA%E8%B4%B7%E6%AC%BE%E4%B9%B0880%E4%B8%87%E4%BF%9D%E9%99%A9%E6%97%A0%E5%8A%9B%E7%BB%AD%E4%BF%9D%23"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "对经济前景的悲观焦虑 vs 官方倡导的信心提振",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1187.3万",
+    "id": "82ff7ecf4698",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "针对社会上流传的“经济寒冬论”，《人民日报》发表观点将其比作流感病毒。文章旨在回应市场上的悲观情绪，认为这种言论夸大了困难。该观点发布后在多个平台上引发转发与热烈讨论，公众对经济发展的信心与预期成为核心焦点。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "人民日报：“经济寒冬论”是流感病毒",
+    "title_zh": "人民日报评“经济寒冬论”是流感病毒",
+    "url": "https://www.douyin.com/hot/2832258"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "生命安全的不确定性 vs 急切的救援期盼",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1155.5万",
+    "id": "9b88db819fae",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "山西省新绛县一处化工厂发生爆炸事故，导致5人失联。具体的事故起因与现场搜救工作尚未在输入中全面披露。相关消息引发了公众对工业安全的关切。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": "山西新绛一化工厂爆炸5人失联",
+    "title_zh": "山西新绛一化工厂爆炸5人失联",
+    "url": "https://www.douyin.com/hot/2830282"
+  },
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度110.5万",
+    "id": "302ef5c92a04",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "电商平台京东近期上线了追觅品牌的清仓特惠专题页面。",
+    "tags": [
+      "职场生活"
+    ],
+    "title": "京东上线追觅清仓专题页",
+    "title_zh": "京东上线追觅清仓专题页",
+    "url": "https://s.weibo.com/weibo?q=%23%E4%BA%AC%E4%B8%9C%E4%B8%8A%E7%BA%BF%E8%BF%BD%E8%A7%85%E6%B8%85%E4%BB%93%E4%B8%93%E9%A2%98%E9%A1%B5%23"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "传奇巨星陨落的哀伤与致敬",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1158.9万",
+    "id": "e7c39159a360",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "美国知名演员、导演克林特·伊斯特伍德（Clint Eastwood）去世的消息传出，引发全球影迷的悼念。作为影坛传奇，他的多部经典作品深远影响了几代观众。各界人士纷纷发文表达对这位艺术家的哀思。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "美国著名演员伊斯特伍德去世",
+    "title_zh": "美国著名演员伊斯特伍德去世",
+    "url": "https://www.douyin.com/hot/2828244"
+  },
+  {
+    "also_in": [],
+    "channel": "微博热搜",
+    "drama_signal": "默默承担的责任 vs 不愿明说的孝心",
+    "flags": [],
+    "heat_text": "微博热搜第1·热度114.6万",
+    "id": "514282b531ef",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "weibo_hot",
+    "source_name": "微博·热搜",
+    "summary_zh": "微博热搜话题“超六成年轻人反向给父母悄悄兜底”引发广泛讨论。这一现象显示出当代年轻人在面对家庭经济或突发状况时，往往选择默默承担责任、在背后给予父母经济或心理上的支持。话题折射出当代家庭代际关系的转变，引发网友对年轻人家庭责任与隐忍付出的共鸣。",
+    "tags": [
+      "关系讨论",
+      "职场生活"
+    ],
+    "title": "超六成年轻人反向给父母悄悄兜底",
+    "title_zh": "超六成年轻人反向给父母悄悄兜底",
+    "url": "https://s.weibo.com/weibo?q=%23%E8%B6%85%E5%85%AD%E6%88%90%E5%B9%B4%E8%BD%BB%E4%BA%BA%E5%8F%8D%E5%90%91%E7%BB%99%E7%88%B6%E6%AF%8D%E6%82%84%E6%82%84%E5%85%9C%E5%BA%95%23"
+  },
+  {
+    "also_in": [],
+    "channel": "抖音热榜",
+    "drama_signal": "商业巨头与顶级球星解约的震惊与猜测",
+    "flags": [],
+    "heat_text": "抖音热榜第1·热度1173万",
+    "id": "681861994d3e",
+    "kind": "trend",
+    "published": "",
+    "rank": 1,
+    "region": "cn",
+    "score": 0.705,
+    "section": "daily",
+    "source": "douyin_hot",
+    "source_name": "抖音·热榜",
+    "summary_zh": "知名运动品牌耐克（Nike）被曝已终止与球星凯文·杜兰特（Kevin Durant）的合作关系。该消息在各大平台引发热议。目前官方合作变动的具体细节尚待更多报道。",
+    "tags": [
+      "体育",
+      "社会热点"
+    ],
+    "title": "耐克终止与杜兰特合作",
+    "title_zh": "耐克（Nike）终止与凯文·杜兰特（Kevin Durant）合作",
+    "url": "https://www.douyin.com/hot/2825313"
+  },
+  {
+    "also_in": [
+      "Vulture",
+      "IndieWire"
+    ],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [
+      "follow_up"
+    ],
+    "heat_text": "维基浏览29.4万（12/18），较前日×1.5",
+    "id": "c49d5252fd21",
+    "kind": "rank",
+    "published": "2026-12-18T00:00:00+00:00",
+    "rank": 6,
+    "region": "intl",
+    "score": 0.6683,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "由丹尼斯·维伦纽瓦（Denis Villeneuve）执导的史诗科幻电影系列作品。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Dune: Part Three",
+    "title_zh": "《沙丘：第三部》（Dune: Part Three）",
+    "url": "https://en.wikipedia.org/wiki/Dune%3A_Part_Three"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览54.5万（12/24），较前日×1.4",
+    "id": "799bf12726a6",
+    "kind": "rank",
+    "published": "2026-12-24T00:00:00+00:00",
+    "rank": 4,
+    "region": "intl",
+    "score": 0.4619,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": ".xxx 是互联网域名系统中的一个顶级域，专门用于成人娱乐内容。近日该条目在英文维基百科上的浏览量出现显著上升。",
+    "tags": [
+      "社会热点"
+    ],
+    "title": ".xxx",
+    "title_zh": ".xxx 顶级域名",
+    "url": "https://en.wikipedia.org/wiki/.xxx"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览53.7万（12/24），较前日×8.6",
+    "id": "2ffa2d135e05",
+    "kind": "rank",
+    "published": "2026-12-24T00:00:00+00:00",
+    "rank": 5,
+    "region": "intl",
+    "score": 0.4614,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "《国王》（King）是一部 2026 年上映的印度印地语动作惊悚电影，由西达特·阿南德（Siddharth Anand）执导，并与苏乔伊·戈什（Sujoy Ghosh）等人共同编剧。该片近期在维基百科上获得了极高的搜索与浏览关注度。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "King (2026 film)",
+    "title_zh": "动作惊悚电影《国王》",
+    "url": "https://en.wikipedia.org/wiki/King_%282026_film%29"
+  },
+  {
+    "also_in": [
+      "Deadline"
+    ],
+    "channel": "谷歌趋势",
+    "drama_signal": "选手间的社交博弈与冠军归属的悬念",
+    "flags": [],
+    "heat_text": "谷歌搜索量200+（24小时）",
+    "id": "8b07bccd8b9b",
+    "kind": "trend",
+    "published": "2026-12-18T18:50:00-08:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4516,
+    "section": "daily",
+    "source": "google_trends_us",
+    "source_name": "谷歌趋势·美国",
+    "summary_zh": "美国流媒体平台Hulu播出的真人秀节目《圆圈》（The Circle）第八季正式迎来了总决赛并决出了最终冠军。与此同时，官方也公布了第九季的演员招募与首播日期等最新筹备动态。该节目长期以来备受观众关注，吸引了大量粉丝追踪选手的社交策略与淘汰过程。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "who won the circle",
+    "title_zh": "真人秀《圆圈》（The Circle）第八季在Hulu揭晓冠军",
+    "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览62.3万（12/20），较前日×9.4",
+    "id": "5a1d58a30c73",
+    "kind": "rank",
+    "published": "2026-12-20T00:00:00+00:00",
+    "rank": 4,
+    "region": "intl",
+    "score": 0.4349,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "印地语真人秀电视节目《老大哥》（Bigg Boss）第20季。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Bigg Boss (Hindi TV series) season 20",
+    "title_zh": "《老大哥》（Bigg Boss）印地语版第20季",
+    "url": "https://en.wikipedia.org/wiki/Bigg_Boss_%28Hindi_TV_series%29_season_20"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Billboard"
+    ],
+    "channel": "滚石",
+    "drama_signal": "回忆录隐私曝光 vs 旧爱发声呼吁保护",
+    "flags": [],
+    "heat_text": "",
+    "id": "b0b5e8147600",
+    "kind": "news",
+    "published": "2026-12-22T02:53:11+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4344,
+    "section": "daily",
+    "source": "rollingstone_rss",
+    "source_name": "滚石 Rolling Stone",
+    "summary_zh": "布兰妮·斯皮尔斯（Britney Spears）发文为前男友贾斯汀·汀布莱克（Justin Timberlake）辩护，此前汀布莱克在 Apple TV 推出了个人纪录片《汀布莱克》（Timberlake）。该纪录片涉及了两人过去的恋情，并回应了布兰妮在其 2023 年回忆录《我心中的女人》（The Woman in Me）中提到的出轨指控与堕胎经历。布兰妮表示，自己当初出于商业目的并在极度脆弱敏感的时期才出版了回忆录，并坦言不愿看到媒体挑起两人对立，呼吁公众不要再向贾斯汀提出本属于个人隐私的问题。",
+    "tags": [
+      "明星八卦",
+      "音乐演出"
+    ],
+    "title": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
+    "title_zh": "布兰妮·斯皮尔斯发文敦促大众因纪录片《汀布莱克》而“放过贾斯汀”",
+    "url": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览20.7万（12/24），较前日×1.8",
+    "id": "42ae32b07fd2",
+    "kind": "rank",
+    "published": "2026-12-24T00:00:00+00:00",
+    "rank": 8,
+    "region": "intl",
+    "score": 0.4327,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "《克利夫·布思的进一步冒险》（The Further Mis-Adventures of Cliff Booth）是一部 2026 年上映的美国犯罪喜剧剧情片，由大卫·芬奇（David Fincher）执导、昆汀·塔伦蒂诺（Quentin Tarantino）编剧。该片在网络上引发了影迷的广泛热议。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "The Further Mis-Adventures of Cliff Booth",
+    "title_zh": "电影《克利夫·布思的进一步冒险》",
+    "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth"
+  },
+  {
+    "also_in": [
+      "IndieWire",
+      "Billboard",
+      "NME",
+      "NPR 文化"
+    ],
+    "channel": "滚石",
+    "drama_signal": "传奇一生的谢幕 vs 影迷的不舍怀念",
+    "flags": [],
+    "heat_text": "",
+    "id": "a6ec518b34eb",
+    "kind": "news",
+    "published": "2026-12-23T01:50:19+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4312,
+    "section": "daily",
+    "source": "rollingstone_rss",
+    "source_name": "滚石 Rolling Stone",
+    "summary_zh": "曾凭借多部经典作品荣获奥斯卡奖的传奇演员兼导演克林特·伊斯特伍德（Clint Eastwood）因自然原因在加利福尼亚州卡梅尔的牧场去世，享年96岁。他的演艺生涯跨越了七十多年，曾在银幕上塑造了“无名客”和“肮脏哈利”等一系列冷硬、坚毅的标志性硬汉形象。随后他成功转型为导演，执导了《不可饶恕》（Unforgiven）、《百万美元宝贝》（Million Dollar Baby）以及《美国狙击手》（American Sniper）等多部深刻剖析孤立个体的杰作，成为好莱坞最具影响力的电影巨匠之一。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "Clint Eastwood, Oscar-Winning Actor and Director, Dead at 96",
+    "title_zh": "奥斯卡获奖演员兼导演克林特·伊斯特伍德去世，享年96岁",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/"
+  },
+  {
+    "also_in": [
+      "IndieWire",
+      "Billboard",
+      "NPR 文化"
+    ],
+    "channel": "Deadline",
+    "drama_signal": "一代硬汉传奇落幕的遗憾与敬意",
+    "flags": [],
+    "heat_text": "",
+    "id": "bf6f2e4015ae",
+    "kind": "news",
+    "published": "2026-12-23T01:49:00+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4311,
+    "section": "daily",
+    "source": "deadline_rss",
+    "source_name": "Deadline",
+    "summary_zh": "曾主演《荒野大镖客》（A Fistful of Dollars）、《肮脏的哈里》（Dirty Harry）及执导《不可饶恕》（Unforgiven）的好莱坞硬汉演员兼导演克林特·伊斯特伍德（Clint Eastwood）于加州牧场安详离世，享年 96 岁。他一生横跨台前幕后，凭借极具个人风格的硬汉形象和精湛的导演功力荣获四项奥斯卡奖，被公认为好莱坞最具标志性的传奇人物之一。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
+    "title_zh": "好莱坞传奇巨星克林特·伊斯特伍德逝世，享年96岁",
+    "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览17.9万（12/24），较前日×1.7",
+    "id": "a3505676dc40",
+    "kind": "rank",
+    "published": "2026-12-24T00:00:00+00:00",
+    "rank": 11,
+    "region": "intl",
+    "score": 0.4284,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "《狼人》（Werwulf）是一部 2026 年上映的哥特超自然民间恐怖电影，由罗伯特·埃格斯（Robert Eggers）执导并与许恩（Sjón）共同编剧。该片独特的题材吸引了大量影迷在维基百科上检索相关信息。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Werwulf",
+    "title_zh": "哥特超自然恐怖片《狼人》",
+    "url": "https://en.wikipedia.org/wiki/Werwulf"
+  },
+  {
+    "also_in": [
+      "Billboard",
+      "NME"
+    ],
+    "channel": "滚石",
+    "drama_signal": "亡命鸳鸯的亡命追逐与枪战对决",
+    "flags": [],
+    "heat_text": "",
+    "id": "320333dbc8a8",
+    "kind": "news",
+    "published": "2026-12-24T00:48:36+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4281,
+    "section": "daily",
+    "source": "rollingstone_rss",
+    "source_name": "滚石 Rolling Stone",
+    "summary_zh": "说唱歌手特拉维斯·斯科特（Travis Scott）与在《侠盗猎车手 VI》（Grand Theft Auto VI）中饰演露西亚·卡米诺斯（Lucia Caminos）的演员曼妮·L·佩雷斯（Manni L. Perez）合作，推出了新歌《Burn This Shit Down》的音乐录影带。该曲收录于《GTA VI》游戏的豪华版原声带中。MV 由加布里埃尔·摩西（Gabriel Moses）执导，整体充满动作惊悚片风格，展现了一场迈阿密抢劫、警察追捕以及最后在罪恶都市（Vice City）脱衣舞俱乐部爆发枪战的惊险场景。",
+    "tags": [
+      "音乐演出",
+      "游戏动漫"
+    ],
+    "title": "Travis Scott Teams Up With ‘GTA VI’ Star Manni L. Perez for ‘Burn This Shit Down’ Video",
+    "title_zh": "特拉维斯·斯科特携手《GTA VI》演员曼妮·L·佩雷斯发布新歌MV",
+    "url": "https://www.rollingstone.com/music/music-news/travis-scott-manni-l-perez-burn-this-shit-down-video-gta-vi-1235683365/"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "IndieWire"
+    ],
+    "channel": "Deadline",
+    "drama_signal": "大片强势救市带来的票房回暖高潮",
+    "flags": [],
+    "heat_text": "",
+    "id": "43682753aad7",
+    "kind": "news",
+    "published": "2026-12-23T00:20:00+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4267,
+    "section": "daily",
+    "source": "deadline_rss",
+    "source_name": "Deadline",
+    "summary_zh": "据 Rentrak 数据显示，在《复仇者联盟：末日之战》（Avengers: Doomsday）与《沙丘：第三部》（Dune: Part Three）等大片带动下，北美（美国和加拿大）电影总票房在 12 月 22 日正式跨过 10 亿美元门槛。这是自 2019 年以来该地区年度总票房首次恢复至百亿规模，创下疫情后北美电影市场的最高年度吸金纪录。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "U.S. Box Office Crosses $10B For The First Time Since 2019",
+    "title_zh": "美国与加拿大电影票房在2019年后首次突破100亿美元",
+    "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/"
+  },
+  {
+    "also_in": [
+      "Deadline",
+      "IndieWire"
+    ],
+    "channel": "好莱坞报道者",
+    "drama_signal": "影院行业复苏的喜悦 vs 头部大片对市场的强力支撑",
+    "flags": [],
+    "heat_text": "",
+    "id": "d734291d06a1",
+    "kind": "news",
+    "published": "2026-12-23T00:16:57+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4266,
+    "section": "daily",
+    "source": "thr_rss",
+    "source_name": "好莱坞报道者 THR",
+    "summary_zh": "得益于《复仇者联盟：末日之战》（Avengers: Doomsday）与《沙丘：第三部》（Dune: Part Three）等热门大片的强劲带动，2026 年北美电影总票房在 12 月 22 日正式突破 10 亿美元大关。这是自 2019 年新冠疫情暴发以来，北美年度票房首次重返百亿规模。此前该年度已创下多个亮眼的周末票房纪录，标志着电影院线市场的全面复苏。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "Domestic Box Office Crosses $10B in First Since 2019",
+    "title_zh": "北美电影票房自2019年以来首次突破100亿美元",
+    "url": "https://www.hollywoodreporter.com/movies/movie-news/domestic-2026-box-office-10-billion-spider-man-doomsday-1236782584/"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Billboard"
+    ],
+    "channel": "滚石",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "",
+    "id": "69a2f923d505",
+    "kind": "news",
+    "published": "2026-12-25T00:00:25+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4258,
+    "section": "daily",
+    "source": "rollingstone_rss",
+    "source_name": "滚石 Rolling Stone",
+    "summary_zh": "由马克·米罗（Mark Mylod）执导、改编自J.K.罗琳（J.K. Rowling）同名畅销小说的全新《哈利·波特》（Harry Potter）电视剧集于圣诞节当天在HBO Max首播。该剧启用全新演员阵容重新演绎哈利、罗恩和赫敏的故事，这也是该经典IP首次被改编为电视剧。由于HBO Max目前不提供免费试用，媒体为预算有限的粉丝整理了一些无需直接付费的观看替代方案与技巧。 Reddit上的剧迷对该剧反响热烈，部分观众表示最初持怀疑态度但看后极为惊艳，甚至有人称赞其“完美无缺”。",
+    "tags": [
+      "影视综艺"
+    ],
+    "title": "How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free",
+    "title_zh": "HBO Max全新《哈利·波特》（Harry Potter）剧集圣诞节上线，媒…",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-harry-potter-philosophers-stone-tv-series-online-free-stream-1235683327/"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Vulture"
+    ],
+    "channel": "Deadline",
+    "drama_signal": "突发意外 vs 劫后余生",
+    "flags": [],
+    "heat_text": "",
+    "id": "54db117ed2e8",
+    "kind": "news",
+    "published": "2026-12-20T22:21:39+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4211,
+    "section": "daily",
+    "source": "deadline_rss",
+    "source_name": "Deadline",
+    "summary_zh": "《比弗利娇妻》（The Real Housewives of Beverly Hills）参演者、前网飞（Netflix）首席营销官博佐玛·圣约翰在加勒比海度假别墅度蜜月时遭遇严重意外。她在试图通过三楼的主卧玻璃楼梯扶手保持平衡时，玻璃突然碎裂，导致她直接从三楼坠落到一楼的水泥地面上。她全身受严重重伤并接受了手术，医生称她能幸存下来是个奇迹，目前正在康复中。",
+    "tags": [
+      "明星八卦",
+      "社会热点"
+    ],
+    "title": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
+    "title_zh": "博佐玛·圣约翰（Bozoma Saint John）度蜜月时从三楼跌落受重伤",
+    "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/"
+  },
+  {
+    "also_in": [
+      "Deadline",
+      "Vulture"
+    ],
+    "channel": "好莱坞报道者",
+    "drama_signal": "新婚蜜月的极致喜悦 vs 遭遇严重意外的生死瞬间",
+    "flags": [],
+    "heat_text": "",
+    "id": "3ae69854d34d",
+    "kind": "news",
+    "published": "2026-12-20T22:14:41+00:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4208,
+    "section": "daily",
+    "source": "thr_rss",
+    "source_name": "好莱坞报道者 THR",
+    "summary_zh": "真人秀《比弗利山庄娇妻》（The Real Housewives of Beverly Hills）明星兼营销高管波佐玛·圣约翰（Bozoma Saint John）近日在社交媒体透露，她在与基利·沃森（Keely Watson）结婚后前往梦幻蜜月度假。然而就在蜜月的第一天，当她试图扶着酒店三楼主套房的玻璃楼梯扶手下楼时，玻璃护栏突然断裂，导致她直接坠落到三层楼底部的混凝土地面上。她全身多处遭受毁灭性重伤，经急救人员赶到后被直升机送往医院接受紧急手术。医生及护士均表示她能生还堪称奇迹。",
+    "tags": [
+      "明星八卦",
+      "社会热点"
+    ],
+    "title": "‘RHOBH’ Star Bozoma Saint John Airlifted to Hospital After “Devastating’ Fall During Honeymoon",
+    "title_zh": "《比弗利山庄娇妻》明星波佐玛·圣约翰度蜜月时三楼坠落",
+    "url": "https://www.hollywoodreporter.com/news/general-news/rhobh-bozoma-saint-john-injured-fall-honeymoon-hospital-1236781012/"
+  },
+  {
+    "also_in": [
+      "好莱坞报道者",
+      "Deadline"
+    ],
+    "channel": "Vulture",
+    "drama_signal": "新婚喜悦 vs 突发重伤的打击",
+    "flags": [],
+    "heat_text": "",
+    "id": "23b28e015d0f",
+    "kind": "news",
+    "published": "2026-12-20T16:15:36-05:00",
+    "rank": null,
+    "region": "intl",
+    "score": 0.4182,
+    "section": "daily",
+    "source": "vulture_rss",
+    "source_name": "Vulture",
+    "summary_zh": "《比弗利娇妻》明星博佐玛·圣约翰在度假别墅度蜜月时遭遇意外，从三楼阳台的玻璃楼梯扶手处坠落至水泥地面。她在社交媒体发布视频透露自己全身受重伤，并表示医生认为能存活下来已属奇迹。她的好友安迪·科恩（Andy Cohen）等名人纷纷留言为她祈福。",
+    "tags": [
+      "明星八卦",
+      "社会热点"
+    ],
+    "title": "RHOBH’s Bozoma Saint John Falls Three Stories on Honeymoon",
+    "title_zh": "《比弗利娇妻》（RHOBH）成员博佐玛·圣约翰（Bozoma Saint Jo…",
+    "url": "http://www.vulture.com/article/rhobh-bozoma-saint-john-balcony-fall.html?utm_source=rss&utm_medium=social_acct&utm_campaign=feed-part"
+  },
+  {
+    "also_in": [],
+    "channel": "维基百科",
+    "drama_signal": "",
+    "flags": [],
+    "heat_text": "维基浏览32.3万（12/21）",
+    "id": "d97bf884d485",
+    "kind": "rank",
+    "published": "2026-12-21T00:00:00+00:00",
+    "rank": 6,
+    "region": "intl",
+    "score": 0.4152,
+    "section": "daily",
+    "source": "wikipedia_top_en",
+    "source_name": "维基百科英文版·日浏览榜",
+    "summary_zh": "美国男演员兰斯·亨利克森（Lance Henriksen）。",
+    "tags": [
+      "影视综艺",
+      "怀旧"
+    ],
+    "title": "Lance Henriksen",
+    "title_zh": "兰斯·亨利克森",
+    "url": "https://en.wikipedia.org/wiki/Lance_Henriksen"
+  }
+]
