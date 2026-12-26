@@ -5227,5 +5227,118 @@
       "status": "sent",
       "ts": "2026-12-25T10:17:21.835718+00:00"
     }
+  },
+  "2026-12-26": {
+    "_complete_daily": true,
+    "ch_bbc_ent_rss": {
+      "message_id": 1042,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:36.699537+00:00"
+    },
+    "ch_bilibili_ranking": {
+      "message_id": 1048,
+      "status": "sent",
+      "ts": "2026-12-26T03:09:01.402059+00:00"
+    },
+    "ch_billboard_rss": {
+      "message_id": 1039,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:24.683058+00:00"
+    },
+    "ch_deadline_rss": {
+      "message_id": 1035,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:08.556357+00:00"
+    },
+    "ch_dexerto_rss": {
+      "message_id": 1033,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:00.561546+00:00"
+    },
+    "ch_douban_movie_hot": {
+      "message_id": 1049,
+      "status": "sent",
+      "ts": "2026-12-26T03:09:05.425890+00:00"
+    },
+    "ch_douyin_hot": {
+      "message_id": 1046,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:53.264219+00:00"
+    },
+    "ch_duanju_gongcheng": {
+      "message_id": 1050,
+      "status": "sent",
+      "ts": "2026-12-26T03:09:09.426481+00:00"
+    },
+    "ch_google_trends_us": {
+      "message_id": 1031,
+      "status": "sent",
+      "ts": "2026-12-26T03:07:55.979309+00:00"
+    },
+    "ch_indiewire_rss": {
+      "message_id": 1038,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:20.643897+00:00"
+    },
+    "ch_justwatch_us": {
+      "message_id": 1044,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:45.080301+00:00"
+    },
+    "ch_nme_rss": {
+      "message_id": 1041,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:32.672985+00:00"
+    },
+    "ch_npr_rss": {
+      "message_id": 1043,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:40.718981+00:00"
+    },
+    "ch_pitchfork_rss": {
+      "message_id": 1040,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:28.674670+00:00"
+    },
+    "ch_rollingstone_rss": {
+      "message_id": 1036,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:12.564154+00:00"
+    },
+    "ch_thr_rss": {
+      "message_id": 1034,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:04.559913+00:00"
+    },
+    "ch_vulture_rss": {
+      "message_id": 1037,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:16.611227+00:00"
+    },
+    "ch_weibo_hot": {
+      "message_id": 1045,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:49.220525+00:00"
+    },
+    "ch_wikipedia_top_en": {
+      "message_id": 1032,
+      "status": "sent",
+      "ts": "2026-12-26T03:07:56.561662+00:00"
+    },
+    "ch_zhihu_hot": {
+      "message_id": 1047,
+      "status": "sent",
+      "ts": "2026-12-26T03:08:57.362035+00:00"
+    },
+    "drama#1": {
+      "message_id": 149,
+      "status": "sent",
+      "ts": "2026-12-26T03:09:13.420752+00:00"
+    },
+    "nav": {
+      "message_id": 1051,
+      "status": "sent",
+      "ts": "2026-12-26T03:09:17.943586+00:00"
+    }
   }
 }
