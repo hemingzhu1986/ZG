@@ -5869,6 +5869,7 @@
   },
   "2027-01-01": {
     "_complete_daily": true,
+    "_complete_weekly": true,
     "ch_bbc_ent_rss": {
       "message_id": 1165,
       "status": "sent",
@@ -5993,6 +5994,21 @@
       "message_id": 1174,
       "status": "sent",
       "ts": "2027-01-01T03:09:20.868411+00:00"
+    },
+    "weekly#1": {
+      "message_id": 1176,
+      "status": "sent",
+      "ts": "2027-01-01T10:55:13.442515+00:00"
+    },
+    "weekly#2": {
+      "message_id": 1177,
+      "status": "sent",
+      "ts": "2027-01-01T10:55:14.230222+00:00"
+    },
+    "weekly#3": {
+      "message_id": 1178,
+      "status": "sent",
+      "ts": "2027-01-01T10:55:18.389581+00:00"
     }
   }
 }
